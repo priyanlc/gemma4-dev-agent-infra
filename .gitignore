@@ -1,0 +1,13 @@
+# credentials and machine-specific files
+*.env
+env
+!*.example
+id_*
+*.pem
+*.key
+authorized_keys
+known_hosts
+.netrc
+__pycache__/
+.DS_Store
+logs/
